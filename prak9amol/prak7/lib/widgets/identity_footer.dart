@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 
 // GANTI dengan NIM dan nama lengkap Kalian sendiri
-const String kNim = '2311533001';
-const String kNama = 'Tiara Azizah';
+const String kNim = '2311532017';
+const String kNama = 'Achmad Abidy';
 
 class IdentityFooter extends StatelessWidget {
   const IdentityFooter({super.key, required this.child});
