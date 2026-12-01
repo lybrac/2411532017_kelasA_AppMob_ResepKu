@@ -1,0 +1,5 @@
+flutter pub add shared_preferences
+flutter pub add sqflite path
+flutter pub add dev:sqflite_common_ffi dev:shared_preferences_platform_interface
+
+# Hapus file: lib/providers/theme_provider.dart
